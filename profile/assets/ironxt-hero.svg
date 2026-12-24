@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="IRON-XT — From your Main server to every screen">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121722"/>
+      <stop offset="0.55" stop-color="#0E1116"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#1b2433" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0E1116" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F8FB"/>
+      <stop offset="0.5" stop-color="#CDD4DF"/>
+      <stop offset="1" stop-color="#8A94A4"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A94A4" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#CDD4DF" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ground -->
+  <rect width="1280" height="400" fill="url(#ground)"/>
+  <rect width="1280" height="400" fill="url(#glow)"/>
+  <!-- faint baseline grid (diegetic signal field) -->
+  <g stroke="#202733" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="80" x2="1280" y2="80"/>
+    <line x1="0" y1="160" x2="1280" y2="160"/>
+    <line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="0" y1="320" x2="1280" y2="320"/>
+  </g>
+  <rect width="1280" height="400" fill="#0E1116" opacity="0.18"/>
+
+  <!-- ============ LEFT: logo lockup + wordmark + tagline ============ -->
+  <!-- IX mark: silver I + red X on a dark rounded square -->
+  <g transform="translate(96,120)">
+    <rect x="0" y="0" width="112" height="112" rx="22" fill="#0F1219" stroke="#2F3641" stroke-width="1.5"/>
+    <!-- I -->
+    <path fill="#D6DBE4" d="M24.2 30.4L53.0 30.4L53.0 40.8L45.6 40.8L45.6 71.2L53.0 71.2L53.0 81.6L24.2 81.6L24.2 71.2L31.4 71.2L31.4 40.8L24.2 40.8Z"/>
+    <!-- X -->
+    <path fill="#FF2D46" d="M60.6 27.6L73.2 46.6L85.8 27.6L97.4 35.3L81.6 56.0L97.4 76.7L85.8 84.4L73.2 65.4L60.6 84.4L49.0 76.7L64.8 56.0L49.0 35.3Z"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="232" y="168" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="1.5" fill="url(#silver)">IRON<tspan fill="#E71D2F">-XT</tspan></text>
+  <!-- tagline -->
+  <text x="234" y="214" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="0.2" fill="#CDD4DF">From your Main server to every screen.</text>
+  <!-- sub -->
+  <text x="235" y="250" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="1" fill="#8E96A4">STREAMING&#160;/&#160;MEDIA&#160;MANAGEMENT</text>
+
+  <!-- ============ RIGHT: signal fan — one Main → balancers → every screen ============ -->
+  <g transform="translate(792,70)">
+    <!-- traces (fan) from Main to each screen -->
+    <g fill="none" stroke="url(#trace)" stroke-width="2">
+      <path d="M44,130 C150,130 150,36 300,36"/>
+      <path d="M44,130 C150,130 150,96 300,96"/>
+      <path d="M44,130 C150,130 150,164 300,164"/>
+      <path d="M44,130 C150,130 150,224 300,224"/>
+    </g>
+    <!-- balancer waypoints -->
+    <g fill="#1F242C" stroke="#3A414D" stroke-width="1.5">
+      <circle cx="150" cy="66" r="7"/>
+      <circle cx="150" cy="130" r="7"/>
+      <circle cx="150" cy="194" r="7"/>
+    </g>
+    <!-- signal pulse dots -->
+    <circle cx="150" cy="36" r="3.4" fill="#6E97F6"/>
+    <circle cx="244" cy="36" r="3.4" fill="#35C97B"/>
+    <circle cx="214" cy="164" r="3.4" fill="#6E97F6"/>
+
+    <!-- Main server node (left) -->
+    <g transform="translate(8,96)">
+      <rect x="0" y="0" width="72" height="68" rx="10" fill="#171B21" stroke="#3A414D" stroke-width="1.5"/>
+      <rect x="12" y="13" width="48" height="6" rx="3" fill="#8A94A4"/>
+      <rect x="12" y="27" width="48" height="6" rx="3" fill="#8A94A4"/>
+      <rect x="12" y="41" width="34" height="6" rx="3" fill="#8A94A4"/>
+      <circle cx="52" cy="44" r="4.5" fill="#E71D2F"/>
+    </g>
+    <text x="44" y="192" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="0.5" fill="#8E96A4">MAIN</text>
+
+    <!-- device glyphs (right) : TV, laptop, tablet, phone -->
+    <g stroke="#CDD4DF" stroke-width="2" fill="none">
+      <!-- TV -->
+      <g transform="translate(300,16)"><rect x="0" y="0" width="56" height="36" rx="4"/><line x1="18" y1="44" x2="38" y2="44"/><line x1="28" y1="36" x2="28" y2="44"/></g>
+      <!-- laptop -->
+      <g transform="translate(300,78)"><rect x="4" y="0" width="48" height="30" rx="3"/><path d="M-2,36 L58,36 L52,30 L4,30 Z" fill="#171B21"/></g>
+      <!-- tablet -->
+      <g transform="translate(314,146)"><rect x="0" y="0" width="30" height="40" rx="5"/><line x1="12" y1="34" x2="18" y2="34"/></g>
+      <!-- phone -->
+      <g transform="translate(312,206)"><rect x="0" y="0" width="24" height="42" rx="6"/><line x1="9" y1="36" x2="15" y2="36"/></g>
+    </g>
+  </g>
+
+  <!-- hairline frame accent -->
+  <rect x="0.5" y="0.5" width="1279" height="399" fill="none" stroke="#232933" stroke-width="1"/>
+  <rect x="0" y="396" width="1280" height="4" fill="#E71D2F" opacity="0.9"/>
+</svg>
