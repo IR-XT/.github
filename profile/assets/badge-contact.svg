@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="30" viewBox="0 0 202 30" role="img" aria-label="Contact: info@iron-xt.net">
+  <defs><clipPath id="r"><rect width="202" height="30" rx="6"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="72" height="30" fill="#2A313D"/>
+    <rect x="72" width="130" height="30" fill="#E71D2F"/>
+    <rect width="202" height="30" fill="#fff" opacity="0.02"/>
+  </g>
+  <rect x="0.5" y="0.5" width="201" height="29" rx="6" fill="none" stroke="#000" stroke-opacity="0.18"/>
+  <g font-family="Inter,'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">
+    <text x="36" y="20" text-anchor="middle" fill="#C8CDD6">Contact</text>
+    <text x="137" y="20" text-anchor="middle" fill="#ffffff">info@iron-xt.net</text>
+  </g>
+</svg>

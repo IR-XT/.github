@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="30" viewBox="0 0 206 30" role="img" aria-label="Delivery: Multi-datacentre">
+  <defs><clipPath id="r"><rect width="206" height="30" rx="6"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="74" height="30" fill="#2A313D"/>
+    <rect x="74" width="132" height="30" fill="#303845"/>
+    <rect width="206" height="30" fill="#fff" opacity="0.02"/>
+  </g>
+  <rect x="0.5" y="0.5" width="205" height="29" rx="6" fill="none" stroke="#000" stroke-opacity="0.18"/>
+  <g font-family="Inter,'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">
+    <text x="37" y="20" text-anchor="middle" fill="#C8CDD6">Delivery</text>
+    <text x="140" y="20" text-anchor="middle" fill="#C8CDD6">Multi-datacentre</text>
+  </g>
+</svg>
