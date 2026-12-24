@@ -1,4 +1,4 @@
-<!-- IRON-XT organization profile README — neutral, public. No internals, no secrets, no version numbers. -->
+<!-- IRON-XT organization profile README — public. No internals, no secrets, no release numbers. -->
 <div align="center">
 
 <img src="./assets/ironxt-hero.svg" alt="IRON-XT — From your Main server to every screen" width="100%" />
@@ -17,12 +17,19 @@ operated from a single, modern panel.
   &nbsp;
   <img src="./assets/badge-platform.svg" alt="Platform: Streaming & Media" height="30" />
   &nbsp;
-  <img src="./assets/badge-delivery.svg" alt="Delivery: Multi-datacentre" height="30" />
+  <img src="./assets/badge-status.svg" alt="Early access: Free, limited time" height="30" />
 </p>
 
 </div>
 
 ---
+
+> [!IMPORTANT]
+> **Free for a limited time — anyone can try the full panel while IRON-XT is in early access.**
+> The platform is under active testing and is improved and updated continuously.
+> Hit a problem, or have an idea? We're on it fast — email **[info@iron-xt.net](mailto:info@iron-xt.net)**
+> or [open an issue](https://github.com/IR-XT/feedback/issues/new/choose). Please include a **screenshot**
+> and a **precise description**: the exact steps, what happened, and what you expected.
 
 ## What we do
 
@@ -75,6 +82,51 @@ Built for teams that run live and on-demand media at scale and want to operate a
 provisioning, delivery, monitoring and billing — from one panel, instead of a stack of
 disconnected tools.
 
+## Security &amp; data protection
+
+Protecting your data — and your customers' trust — is central to how IRON-XT is built.
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/icon-isolation.svg" width="48" height="48" alt="" /><br />
+      <b>Isolated by design</b><br />
+      <sub>Each operator's panel, database and workload run in their own separated space — kept apart from every other customer.</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/icon-lock.svg" width="48" height="48" alt="" /><br />
+      <b>Encrypted</b><br />
+      <sub>Traffic and sensitive data are protected with strong, modern encryption.</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/icon-shield.svg" width="48" height="48" alt="" /><br />
+      <b>Verified operations</b><br />
+      <sub>Updates are signed and verified before they run, and every action is governed by precise permissions.</sub>
+    </td>
+  </tr>
+</table>
+
+Security is an ongoing commitment, not a one-time claim. No platform is ever immune, so we test
+continuously, improve constantly, and treat every report seriously. If you believe you've found a
+security issue, please report it privately — see [our security policy](https://github.com/IR-XT/.github/security/policy) or email
+**[info@iron-xt.net](mailto:info@iron-xt.net)**.
+
+## Under the hood
+
+<img src="./assets/tech-stack.svg" alt="Under the hood — PHP 8.4, a native Go delivery engine, Active Code, Telegram bot, and email password reset" width="100%" />
+
+IRON-XT is honest about what runs it:
+
+- **Modern PHP (8.4)** — a current, well-supported core.
+- **A native Go delivery engine** — pulls each source once and fans it out to every viewer and load balancer: lean on resources, built to scale.
+- **Active Code** — a clean activation flow for subscribers.
+- **Telegram bot** — operate the panel and get alerts straight from chat.
+- **Email password reset** — self-service account recovery for admins and resellers.
+
+…alongside load balancers across data centres, granular per-reseller and per-group permissions,
+live connections with a full activity log, updates that don't cut active streams, and delivery to a
+web player and native apps on every screen.
+
 ## Why IRON-XT
 
 - **Built to scale** — from a single server to a fleet across data centres, all on one panel.
@@ -82,6 +134,22 @@ disconnected tools.
 - **Secure by design** — strong isolation and encryption throughout.
 - **Always on** — update and grow without interrupting what's already live.
 - **Every screen** — a web player and native apps, so viewers watch on the screen they already have.
+
+## Report an issue or share feedback
+
+Spotted a bug, or have a feature in mind? Open an issue in our public
+**[feedback repository](https://github.com/IR-XT/feedback/issues/new/choose)** — it's open to everyone.
+*(Our source code stays private; this space is just for reports and ideas.)*
+
+To help us fix things fast, every report should include:
+
+1. **A screenshot** of the problem.
+2. **The exact steps** to reproduce it.
+3. **What actually happened.**
+4. **What you expected** to happen.
+5. **Your browser and device.**
+
+The more precise the report, the faster we can act on it.
 
 ## Support
 
