@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="30" viewBox="0 0 268 30" role="img" aria-label="Early access: Free, limited time">
+  <defs><clipPath id="rs"><rect width="268" height="30" rx="6"/></clipPath></defs>
+  <g clip-path="url(#rs)">
+    <rect width="96" height="30" fill="#2A313D"/>
+    <rect x="96" width="172" height="30" fill="#303845"/>
+    <rect width="268" height="30" fill="#fff" opacity="0.02"/>
+  </g>
+  <rect x="0.5" y="0.5" width="267" height="29" rx="6" fill="none" stroke="#000" stroke-opacity="0.18"/>
+  <circle cx="111" cy="15" r="3.4" fill="#E71D2F"/>
+  <g font-family="Inter,'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">
+    <text x="48" y="20" text-anchor="middle" fill="#C8CDD6">Early access</text>
+    <text x="188" y="20" text-anchor="middle" fill="#C8CDD6">Free · limited time</text>
+  </g>
+</svg>

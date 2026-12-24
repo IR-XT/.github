@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Under the hood — PHP 8.4, a native Go delivery engine, Active Code, Telegram bot, and email password reset">
+  <defs>
+    <linearGradient id="ts-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121722"/>
+      <stop offset="0.55" stop-color="#0E1116"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+    <radialGradient id="ts-glow" cx="0.5" cy="0.30" r="0.8">
+      <stop offset="0" stop-color="#1b2433" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#0E1116" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ts-silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F8FB"/>
+      <stop offset="0.5" stop-color="#CDD4DF"/>
+      <stop offset="1" stop-color="#8A94A4"/>
+    </linearGradient>
+    <linearGradient id="ts-trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A94A4" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#CDD4DF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8A94A4" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#ts-ground)"/>
+  <rect width="1280" height="360" fill="url(#ts-glow)"/>
+  <g stroke="#202733" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="90" x2="1280" y2="90"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="270" x2="1280" y2="270"/>
+  </g>
+
+  <!-- heading -->
+  <text x="80" y="52" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#8E96A4">UNDER THE HOOD</text>
+  <text x="80" y="92" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.4" fill="url(#ts-silver)">A modern, honest stack</text>
+
+  <!-- connecting signal trace through the station centres -->
+  <line x1="178" y1="246" x2="1102" y2="246" stroke="url(#ts-trace)" stroke-width="2"/>
+  <circle cx="640" cy="246" r="3.6" fill="#E71D2F"/>
+  <circle cx="409" cy="246" r="3" fill="#6E97F6"/>
+  <circle cx="871" cy="246" r="3" fill="#35C97B"/>
+
+  <!-- ===== 5 stations ===== -->
+  <!-- station card: x, 170, 196x150 -->
+  <g>
+    <rect x="80"   y="170" width="196" height="150" rx="16" fill="#171B21" stroke="#2F3641" stroke-width="1.5"/>
+    <rect x="311"  y="170" width="196" height="150" rx="16" fill="#171B21" stroke="#2F3641" stroke-width="1.5"/>
+    <rect x="542"  y="170" width="196" height="150" rx="16" fill="#171B21" stroke="#2F3641" stroke-width="1.5"/>
+    <rect x="773"  y="170" width="196" height="150" rx="16" fill="#171B21" stroke="#2F3641" stroke-width="1.5"/>
+    <rect x="1004" y="170" width="196" height="150" rx="16" fill="#171B21" stroke="#2F3641" stroke-width="1.5"/>
+  </g>
+  <!-- red corner accents -->
+  <g fill="#E71D2F">
+    <circle cx="256"  cy="190" r="3"/>
+    <circle cx="487"  cy="190" r="3"/>
+    <circle cx="718"  cy="190" r="3"/>
+    <circle cx="949"  cy="190" r="3"/>
+    <circle cx="1180" cy="190" r="3"/>
+  </g>
+
+  <g fill="none" stroke="#C8CDD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 1 PHP: code brackets -->
+    <g transform="translate(158,196)"><polyline points="14 4 24 14 14 24"/><polyline points="10 4 0 14 10 24"/></g>
+    <!-- 2 Go engine: native fan-out (one source -> three screens) -->
+    <g transform="translate(389,196)"><circle cx="2" cy="14" r="3"/><circle cx="26" cy="2" r="3"/><circle cx="26" cy="14" r="3"/><circle cx="26" cy="26" r="3"/><path d="M5 13 L23 3"/><path d="M5 14 L23 14"/><path d="M5 15 L23 25"/></g>
+    <!-- 3 Active Code: key -->
+    <g transform="translate(620,196)"><circle cx="7" cy="17" r="5"/><path d="M10.5 13.5 L24 0"/><path d="M19 5 L23 9"/><path d="M15 9 L19 13"/></g>
+    <!-- 4 Telegram bot: bot head -->
+    <g transform="translate(851,196)"><rect x="3" y="8" width="22" height="15" rx="4"/><path d="M14 8 V3"/><circle cx="14" cy="2" r="1.6"/><line x1="9" y1="14" x2="9" y2="17"/><line x1="19" y1="14" x2="19" y2="17"/></g>
+    <!-- 5 Email reset: envelope -->
+    <g transform="translate(1082,196)"><rect x="1" y="4" width="26" height="19" rx="3"/><path d="M2 6 L14 15 L26 6"/></g>
+  </g>
+
+  <!-- labels + sublabels -->
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" text-anchor="middle">
+    <text x="178"  y="282" font-size="19" font-weight="700" fill="#EAEDF2">PHP 8.4</text>
+    <text x="409"  y="282" font-size="19" font-weight="700" fill="#EAEDF2">Go engine</text>
+    <text x="640"  y="282" font-size="19" font-weight="700" fill="#EAEDF2">Active Code</text>
+    <text x="871"  y="282" font-size="19" font-weight="700" fill="#EAEDF2">Telegram bot</text>
+    <text x="1102" y="282" font-size="19" font-weight="700" fill="#EAEDF2">Email reset</text>
+  </g>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" font-size="10.5" letter-spacing="0.3" fill="#8E96A4">
+    <text x="178"  y="304">modern core</text>
+    <text x="409"  y="304">native delivery</text>
+    <text x="640"  y="304">activation</text>
+    <text x="871"  y="304">operate from chat</text>
+    <text x="1102" y="304">self-service recovery</text>
+  </g>
+
+  <!-- frame + red base accent -->
+  <rect x="0.5" y="0.5" width="1279" height="359" fill="none" stroke="#232933" stroke-width="1"/>
+  <rect x="0" y="356" width="1280" height="4" fill="#E71D2F" opacity="0.9"/>
+</svg>
