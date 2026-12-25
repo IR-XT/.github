@@ -131,6 +131,16 @@ web player and native apps on every screen.
 
 **Runs on Ubuntu Server 22.04, 24.04 and 26.04 LTS** — a Main server or a load balancer installs on any of the three.
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/langs-light.svg" />
+  <img alt="IRON-XT code languages" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/langs-light.svg" width="100%" />
+</picture>
+<br />
+<sub>These figures reflect the current codebase and will change as IRON-XT is developed and updated.</sub>
+</div>
+
 ## Why IRON-XT
 
 - **Built to scale** — from a single server to a fleet across data centres, all on one panel.
