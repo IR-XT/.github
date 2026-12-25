@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="160" viewBox="0 0 1280 160" role="img" aria-label="Runs on Ubuntu Server 22.04, 24.04 and 26.04 LTS">
+  <defs>
+    <linearGradient id="osSilver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F8FB"/>
+      <stop offset="0.5" stop-color="#CDD4DF"/>
+      <stop offset="1" stop-color="#8A94A4"/>
+    </linearGradient>
+    <linearGradient id="osBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121722"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="158" rx="18" fill="url(#osBg)" stroke="#2F3641" stroke-width="1.5"/>
+  <rect x="1" y="1" width="8" height="158" rx="4" fill="#E71D2F"/>
+
+  <!-- Ubuntu Circle of Friends (official Ubuntu orange #E95420 — intended brand-logo exception) -->
+  <g transform="translate(56,20)">
+    <circle cx="60" cy="60" r="46" fill="none" stroke="#E95420" stroke-width="8"/>
+    <line x1="60" y1="60" x2="60"   y2="14" stroke="#E95420" stroke-width="9" stroke-linecap="round"/>
+    <line x1="60" y1="60" x2="99.8" y2="83" stroke="#E95420" stroke-width="9" stroke-linecap="round"/>
+    <line x1="60" y1="60" x2="20.2" y2="83" stroke="#E95420" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="60"   cy="60" r="10" fill="#E95420"/>
+    <circle cx="60"   cy="14" r="12" fill="#E95420"/>
+    <circle cx="99.8" cy="83" r="12" fill="#E95420"/>
+    <circle cx="20.2" cy="83" r="12" fill="#E95420"/>
+  </g>
+
+  <text x="220" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#8A94A4">RUNS ON</text>
+  <text x="220" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#osSilver)">Ubuntu Server</text>
+
+  <!-- version pills -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g transform="translate(610,72)">
+      <rect x="0" y="0" width="186" height="48" rx="12" fill="#1B2433" stroke="#2F3641" stroke-width="1.5"/>
+      <text x="93" y="31" font-size="23" font-weight="700" fill="#CDD4DF" text-anchor="middle">22.04 LTS</text>
+    </g>
+    <g transform="translate(812,72)">
+      <rect x="0" y="0" width="186" height="48" rx="12" fill="#1B2433" stroke="#2F3641" stroke-width="1.5"/>
+      <text x="93" y="31" font-size="23" font-weight="700" fill="#CDD4DF" text-anchor="middle">24.04 LTS</text>
+    </g>
+    <g transform="translate(1014,72)">
+      <rect x="0" y="0" width="186" height="48" rx="12" fill="#1B2433" stroke="#2F3641" stroke-width="1.5"/>
+      <text x="93" y="31" font-size="23" font-weight="700" fill="#CDD4DF" text-anchor="middle">26.04 LTS</text>
+    </g>
+  </g>
+</svg>
