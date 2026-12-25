@@ -127,6 +127,10 @@ IRON-XT is honest about what runs it:
 live connections with a full activity log, updates that don't cut active streams, and delivery to a
 web player and native apps on every screen.
 
+<img src="./assets/os-support.svg" alt="Runs on Ubuntu Server 22.04, 24.04 and 26.04 LTS" width="100%" />
+
+**Runs on Ubuntu Server 22.04, 24.04 and 26.04 LTS** — a Main server or a load balancer installs on any of the three.
+
 ## Why IRON-XT
 
 - **Built to scale** — from a single server to a fleet across data centres, all on one panel.
