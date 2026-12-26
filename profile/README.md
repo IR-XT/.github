@@ -76,6 +76,94 @@ connections and billing from a single modern panel — on your desktop or from y
   </tr>
 </table>
 
+## A look inside the panel
+
+A guided tour of the operator panel, in both light and dark. The same views scale from a wide
+desktop down to a phone.
+
+> [!NOTE]
+> **These screens use illustrative sample data.** The figures, names, servers and codes are
+> placeholders chosen to show the interface — not real accounts, content or infrastructure.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-dashboard-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-dashboard-light.png" />
+  <img alt="IRON-XT panel — operations dashboard with live connections, streams, throughput and the server fleet" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-dashboard-light.png" width="100%" />
+</picture>
+
+<sub><b>Operations dashboard</b> — platform health at a glance: live connections, streams, throughput, and every server in the fleet.</sub>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-reseller-stats-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-reseller-stats-light.png" />
+  <img alt="IRON-XT panel — reseller statistics: credits, revenue, active lines and per-reseller analytics" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-reseller-stats-light.png" width="100%" />
+</picture>
+
+<sub><b>Reseller statistics</b> — the commercial picture: credits, revenue, active lines, and per-reseller analytics.</sub>
+
+</div>
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-servers-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-servers-light.png" />
+        <img alt="IRON-XT panel — manage servers: the Main server and load balancers with live stats and health" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-servers-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Server fleet</b> — live stats, health and tools for the Main server and every load balancer.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-users-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-users-light.png" />
+        <img alt="IRON-XT panel — users and resellers with accounts, ownership, credits and activity" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-users-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Users &amp; resellers</b> — accounts, ownership, credits, lines and last activity.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-active-codes-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-active-codes-light.png" />
+        <img alt="IRON-XT panel — activation codes by type and status, with connections and expiry" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-active-codes-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Activation codes</b> — issue, track and manage subscriber codes by type and status.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-movies-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-movies-light.png" />
+        <img alt="IRON-XT panel — media library with on-demand content, servers, clients and stream details" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-movies-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Media library</b> — on-demand content with servers, clients and stream details.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-bouquets-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-bouquets-light.png" />
+        <img alt="IRON-XT panel — bouquets grouping channels, movies and series into packages" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-bouquets-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Bouquets</b> — group channels, movies and series into the packages you sell.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-settings-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-settings-light.png" />
+        <img alt="IRON-XT panel — settings for brand, preferences, streaming and security" src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/panel-settings-light.png" width="100%" />
+      </picture>
+      <br /><sub><b>Settings</b> — brand, preferences, streaming, security and more, all in one place.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Who it's for
 
 Built for teams that run live and on-demand media at scale and want to operate all of it —
