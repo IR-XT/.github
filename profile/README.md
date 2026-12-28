@@ -164,6 +164,31 @@ desktop down to a phone.
   </tr>
 </table>
 
+## The customer install journey
+
+A short, cinematic walkthrough of what setting up IRON-XT actually looks like — from your order to a live control panel — captured in the real panel.
+
+<div align="center">
+
+<a href="https://archive.org/details/ironxt-install-journey"><img src="https://raw.githubusercontent.com/IR-XT/.github/main/profile/assets/install-journey-poster.jpg" alt="Watch the IRON-XT install journey — from your order to a live control panel" width="100%" /></a>
+
+<sub><b>From your order to a live panel</b> — the whole setup in one short walkthrough, using the real interface with sample data.</sub>
+
+<br /><br />
+
+▶ <a href="https://archive.org/details/ironxt-install-journey"><b>Watch / stream the video</b></a>
+&nbsp;·&nbsp;
+⬇ <a href="https://github.com/IR-XT/.github/releases/download/install-journey-v2/ironxt_install_journey_v2.mp4"><b>Download MP4 (1080p)</b></a>
+
+</div>
+
+**What you'll see**
+
+1. **Handover** — your panel is provisioned and ready on the gateway, nothing to wire up.
+2. **Guided setup** — the first-run wizard: welcome, server requirements, and the few details it needs.
+3. **One-click install** — the engine installs on your own server, step by step, in front of you.
+4. **Panel ready** — admin login, then your live operations dashboard: streams, users, and fleet health at a glance.
+
 ## Who it's for
 
 Built for teams that run live and on-demand media at scale and want to operate all of it —
